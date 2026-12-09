@@ -70,6 +70,5 @@ as -o calc.o calc.s && ld -o calc calc.o
 ## Repository Contents
 
 * `web_server.s` — Concurrent HTTP `GET`/`POST` server
-* `web_server_notes.txt` — Syscall and debugging reference notes
 * `custom_printf.s` — Bare-metal formatted output routine
 * `calc.s` — Command-line arithmetic and bitwise calculator
