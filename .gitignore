@@ -1,0 +1,5 @@
+*.o
+web_server
+custom_printf
+calc
+web_server_notes.txt
