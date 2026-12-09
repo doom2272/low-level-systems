@@ -48,6 +48,8 @@ mov rcx, [rbx]
 cmp rcx, 0x0
 je error
 mov r13b, [rcx]
+cmp BYTE PTR [rcx+1], 0x0   #makes sure 1 +abc 2  fails (+abc is an invalid operator)
+jne error
 add rbx, 0x8
 
 #check second operand
